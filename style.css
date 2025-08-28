@@ -1,0 +1,25 @@
+body{
+    background-color: rgb(196, 163, 120);
+    text-align: center;
+}
+img{
+    animation: imgeffect 0.9s ease-in-out infinite ;
+}
+@keyframes imgeffect {
+  from {
+    transform: rotateY(10deg);
+  }
+  to {
+    transform: rotateX(20deg);
+  }
+}
+button{
+    padding: 1rem;
+    background-color: rgb(116, 96, 70);
+    font-weight: bolder;
+}
+a{
+    text-decoration: none;
+    color: white;
+    font-size: 26px;
+}
